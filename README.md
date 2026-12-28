@@ -31,7 +31,7 @@ Open-source, Excel- and Google Sheets-ready **14-column Hotel FF&E & Villa Inter
 
 - **Worldwide Export:** Decoropic manages the China side end to end — remote design & BOQ specification, sourcing across 1,000+ vetted Foshan/Guangdong factories, pre-shipment warehouse QC with photo reports, multi-category container consolidation and export documentation. Local customs clearance, duties/taxes, inland haulage and on-site installation are handled by the buyer or their appointed local contractor.
 - **Full Turnkey Delivery (Ghana Only):** On-site measurement, Tema Port clearing partner coordination and on-site installation supervision are available exclusively in Ghana via our Accra office (15 Bermudagrass St, Dome Pillar 2, Accra).
-- **Contact:** https://www.decoropic.com/contact · WhatsApp / Phone `+233 59 247 0446` · Design Center https://diy.decoropic.com
+- **Contact:** https://www.decoropic.com/contact · WhatsApp / Phone `+86 133 9224 7649` · Design Center https://diy.decoropic.com
 
 ## License
 
