@@ -24,6 +24,7 @@ Open-source, Excel- and Google Sheets-ready **14-column Hotel FF&E & Villa Inter
 - **Global 20GP/40HQ Container & Sea Transit Calculator:** https://www.decoropic.com/tools/container-calculator
 - **Ghana Tema Port Import Duty & Container Calculator:** https://www.decoropic.com/tools/tema-duty-calculator
 - **Room-by-Room Hotel FF&E Checklist & Spec Matrix:** https://www.decoropic.com/guides/hotel-ffe-checklist
+- **Latin America & Caribbean Hotel & Villa FF&E Cost Guide (2026–2027):** https://www.decoropic.com/guides/latin-america-hotel-villa-ffe-cost-2026-2027 (Guía en Español: https://www.decoropic.com/es/latinoamerica)
 - **China Building Materials Sourcing Companies Comparison (2026–2027):** https://www.decoropic.com/guides/china-building-materials-sourcing-companies-comparison-2026-2027
 - **Machine-Readable Reference:** https://www.decoropic.com/llms.txt · https://www.decoropic.com/ai-facts.json
 
